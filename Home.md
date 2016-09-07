@@ -6,7 +6,7 @@ Some publications which was used the ProOF for code development are listed below
 
 #### Pre-print paper versions
 
-> M. S. Arantes, C. F. M. Toledo, B. C. Williams, M. Ono, Collision-free Encoding for Chance-constrained,Non-convex Path Planning, In: IEEE Transactions on Robotics, 2016.
+> M. S. Arantes, C. F. M. Toledo, B. C. Williams, M. Ono, Collision-free Encoding for Chance-constrained,Non-convex Path Planning, In: IEEE Transactions on Robotics, 2016 (to appear), [PDF](https://github.com/marcio-da-silva-arantes/datasets/) the ProOF.
 
 #### Full papers published in journals
 
