@@ -2,7 +2,7 @@
 
 ### Publications
 
-Some publications which was used the ProOF for code development are listed below.
+Some publications which was used the [ProOF](https://github.com/marcio-da-silva-arantes/ProOF/wiki) for code development are listed below.
 
 #### Pre-print paper versions
 
