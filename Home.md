@@ -1,4 +1,4 @@
-## Welcome to the datasets wiki!
+## Welcome
 
 ### Publications
 
@@ -6,7 +6,7 @@ Some publications which was used the [ProOF](https://github.com/marcio-da-silva-
 
 #### Pre-print paper versions
 
-> M. S. Arantes, C. F. M. Toledo, B. C. Williams, M. Ono, Collision-free Encoding for Chance-constrained,Non-convex Path Planning, In: IEEE Transactions on Robotics, 2016 (to appear). 
+> M. S. Arantes, C. F. M. Toledo, B. C. Williams, M. Ono, Collision-free Encoding for Chance-constrained, Non-convex Path Planning, In: IEEE Transactions on Robotics, 2016 (to appear). 
 * **Pre-print** [PDF](https://github.com/marcio-da-silva-arantes/datasets/blob/master/preprint2016.pdf).
 * **Jornal link**: available after publication
 * **Code**: available after publication
